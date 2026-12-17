@@ -9,18 +9,18 @@
     "sold_out": true,
     "price": "$666.00"
   },
-  "/product/moondrop": {
-    "name": "VAALDAL / MOON DROP MX",
+  "/product/gaeascradle": {
+    "name": "VANDAL / GAEAS CRADLE MX",
     "sold_out": true,
     "price": "$666.00"
   },
-  "/product/oilslick": {
-    "name": "PEEPSHOW / OIL SLICK MX",
+  "/product/pyreticritual": {
+    "name": "VANDAL / PYRETIC RITUAL MX",
     "sold_out": true,
     "price": "$666.00"
   },
-  "/product/lizardwizard": {
-    "name": "VAALDAL / LIZARD WIZARD MX",
+  "/product/wog": {
+    "name": "VAALDAL / WRATH OF GOD MX",
     "sold_out": true,
     "price": "$666.00"
   }
